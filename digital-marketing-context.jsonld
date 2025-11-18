@@ -1,0 +1,110 @@
+{
+    "@context": {
+        "ngsi-ld": "https://uri.etsi.org/ngsi-ld/v1/",
+        "schema": "https://schema.org/",
+        "dma": "https://smartdatamodels.org/dataModel.DigitalMarketing/",
+
+        "id": "@id",
+        "type": "@type",
+
+        "DigitalMarketingAccount": "dma:DigitalMarketingAccount",
+        "DigitalMetrics": "dma:DigitalMetrics",
+
+        "name": "schema:name",
+        "description": "schema:description",
+        "source": "dma:source",
+        "provider": "schema:provider",
+        "dateObserved": "dma:dateObserved",
+        
+        "refAccount": {
+            "@id": "dma:refAccount",
+            "@type": "@id"
+        },
+        
+        "serviceType": "dma:serviceType",
+        "accountID": "dma:accountID",
+        "aggregationPeriod": "dma:aggregationPeriod",
+
+        "activeUsers": "dma:metrics/audience/activeUsers",
+        "newUsers": "dma:metrics/audience/newUsers",
+        "totalUsers": "dma:metrics/audience/totalUsers",
+        "subscribersGained": "dma:metrics/audience/subscribersGained",
+        "subscribersLost": "dma:metrics/audience/subscribersLost",
+
+        "sessions": "dma:metrics/behavior/sessions",
+        "engagedSessions": "dma:metrics/behavior/engagedSessions",
+        "avgSessionDuration": "dma:metrics/behavior/avgSessionDuration",
+        "userEngagementDuration": "dma:metrics/behavior/userEngagementDuration",
+        "bounceRate": "dma:metrics/behavior/bounceRate",
+        "pagesPerSession": "dma:metrics/behavior/pagesPerSession",
+        "screenPageViews": "dma:metrics/behavior/screenPageViews",
+        "videoViews": "dma:metrics/behavior/videoViews",
+        "views": "dma:metrics/behavior/views",
+        "interactions": "dma:metrics/behavior/interactions",
+        "engagements": "dma:metrics/behavior/engagements",
+
+        "transactions": "dma:metrics/conversion/transactions",
+        "conversions": "dma:metrics/conversion/conversions",
+        "conversionRate": "dma:metrics/conversion/conversionRate",
+        "addToCarts": "dma:metrics/conversion/addToCarts",
+        "checkouts": "dma:metrics/conversion/checkouts",
+        "abandonedCarts": "dma:metrics/conversion/abandonedCarts",
+        "firstTimePurchasers": "dma:metrics/conversion/firstTimePurchasers",
+        "totalPurchasers": "dma:metrics/conversion/totalPurchasers",
+        "ecommercePurchases": "dma:metrics/conversion/ecommercePurchases",
+        "keyEvents": "dma:metrics/conversion/keyEvents",
+        "itemViewEvents": "dma:metrics/conversion/itemViewEvents",
+
+        "totalRevenue": "schema:totalRevenue",
+        "purchaseRevenue": "dma:metrics/revenue/purchaseRevenue",
+        "totalAdRevenue": "dma:metrics/revenue/totalAdRevenue",
+        "averageOrderValue": "dma:metrics/revenue/averageOrderValue",
+        "roas": "dma:metrics/revenue/roas",
+        "cpa": "dma:metrics/revenue/costPerAcquisition",
+        "cpl": "dma:metrics/revenue/costPerLead",
+        "clv": "dma:metrics/revenue/customerLifetimeValue",
+        "itemRefundAmount": "dma:metrics/revenue/itemRefundAmount",
+
+        "impressions": "dma:metrics/ads/impressions",
+        "clicks": "dma:metrics/ads/clicks",
+        "advertiserAdClicks": "dma:metrics/ads/advertiserAdClicks",
+        "spend": "dma:metrics/ads/spend",
+        "advertiserAdCost": "dma:metrics/ads/advertiserAdCost",
+        "ctr": "dma:metrics/ads/clickThroughRate",
+        "cpc": "dma:metrics/ads/costPerClick",
+        "cpm": "dma:metrics/ads/costPerMille",
+        "reach": "dma:metrics/ads/reach",
+        "frequency": "dma:metrics/ads/frequency",
+        "landingPageClicks": "dma:metrics/ads/landingPageClicks",
+        "advertiserAdImpressions": "dma:metrics/ads/advertiserAdImpressions",
+
+        "followers": "dma:metrics/social/followers",
+        "follows": "dma:metrics/social/follows",
+        "likes": "dma:metrics/social/likes",
+        "dislikes": "dma:metrics/social/dislikes",
+        "shares": "dma:metrics/social/shares",
+        "comments": "dma:metrics/social/comments",
+        "reactions": "dma:metrics/social/reactions",
+        "replies": "dma:metrics/social/replies",
+        "retweets": "dma:metrics/social/retweets",
+        "tweets": "dma:metrics/social/tweets",
+        "saved": "dma:metrics/social/saved",
+        "fans": "dma:metrics/social/fans",
+        "favourites": "dma:metrics/social/favourites",
+        "redViews": "dma:metrics/social/redViews",
+
+        "emailOpenRate": "dma:metrics/email/openRate",
+        "emailClickThroughRate": "dma:metrics/email/clickThroughRate",
+        "emailUnsubscribeRate": "dma:metrics/email/unsubscribeRate",
+
+        "churnRate": "dma:metrics/retention/churnRate",
+        "customerRetentionRate": "dma:metrics/retention/retentionRate",
+
+        "organicGoogleSearchImpressions": "dma:metrics/seo/organicImpressions",
+        "organicGoogleSearchClicks": "dma:metrics/seo/organicClicks",
+        "organicGoogleSearchAveragePosition": "dma:metrics/seo/averagePosition",
+        "backlinks": "dma:metrics/seo/backlinks",
+        "domainAuthority": "dma:metrics/seo/domainAuthority",
+        "keywordRankings": "dma:metrics/seo/keywordRankings"
+    }
+}
